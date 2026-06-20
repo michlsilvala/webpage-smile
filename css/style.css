@@ -64,12 +64,22 @@ body {
 
 .card main p {
     /* line-height: 1.8; */
+    min-height: 30px;
+}
+
+#linha1 {
+    color: #ff5fa2;
+    font-size: 1.5rem;
+    /* font-weight: bold; */
+    text-shadow: 0 0 10px rgba(255,95,162,.5);
 }
 
 main span {
      color: #ff5fa2;
     text-shadow: 0 0 10px rgba(255,95,162,.5);
 }
+
+
 
 .card .baixo-card {
     /* height: 40px; */
@@ -82,6 +92,16 @@ main span {
 
 .decoracao {
     font-size: 1.8rem;
+
+    opacity: 0;
+    transform: translateY(15px);
+
+    transition: all .8s ease;
+}
+
+.decoracao.mostrar {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 
