@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg,
+            #090909,
+            #161616,
+            #0f0f0f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 85%;
+    height: 600px;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    border-radius: 30px;
+
+    color: white;
+
+    box-shadow:
+        0 0 180px rgba(240, 56, 148, 0.15);
+        animation: surgir 2s ease;
+}
+
+
+
+.cima-card {
+    /* height: 60px; */
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border-bottom: 1px solid #000;
+    padding: 20px 30px;
+}
+
+.card main {
+    height: calc(100% - 140px);
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    gap: 30px;
+
+    padding: 2rem 2.5rem;
+    font-size: 1.2rem;
+
+}
+
+.card main p {
+    /* line-height: 1.8; */
+}
+
+main span {
+     color: #ff5fa2;
+    text-shadow: 0 0 10px rgba(255,95,162,.5);
+}
+
+.card .baixo-card {
+    /* height: 40px; */
+    border-top: 1px solid #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+
+.decoracao {
+    font-size: 1.8rem;
+}
+
+
+@keyframes surgir {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
