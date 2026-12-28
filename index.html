@@ -4,41 +4,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Webpage smile</title>
+    <meta name="description" content="Uma mensagem curta e uma rosa que abre a cada frase.">
+    <title>Para você</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌹</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <script src="scripts/script.js" defer></script>
-
 </head>
 
 <body>
-    <div class="card">
-        <div class="cima-card">
+    <main>
+        <svg class="rosa" viewBox="-200 -200 400 520" aria-hidden="true">
+            <defs>
+                <radialGradient id="petala" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="165">
+                    <stop offset="0" stop-color="#4d0518" />
+                    <stop offset="0.55" stop-color="#a81238" />
+                    <stop offset="1" stop-color="#e2395f" />
+                </radialGradient>
+            </defs>
+            <g class="planta">
+                <g class="caule">
+                    <path class="haste" d="M0 40 C 10 140, -18 210, 6 318" />
+                    <path class="folha esquerda" d="M-2 222 C -40 172, -104 172, -132 200 C -104 238, -44 246, -2 222 Z" />
+                    <path class="folha direita" d="M-3 262 C 28 214, 84 206, 116 226 C 92 268, 38 284, -3 262 Z" />
+                </g>
+                <g id="petalas"></g>
+            </g>
+        </svg>
 
-            <i class="fa-solid fa-ellipsis"></i>
-
+        <div class="mensagem">
+            <p>A mulher mais linda do mundo existe...</p>
+            <p>Está exatamente aqui agora...</p>
+            <p>Lendo essa mensagem...</p>
+            <p>Nesse exato momento...</p>
+            <p class="final">Ela está sorrindo ☺️</p>
         </div>
-        <main>
-            <p id="linha1"></p>
-            <p id="linha2"></p>
-            <p id="linha3"></p>
-            <p id="linha4"></p>
-            <p id="linha5"></p>
 
-            <div class="decoracao">
-                🌹 ❤️ 
-            </div>
-
-        </main>
-        <div class="baixo-card">
-            <i class="fa-solid fa-heart"></i>
-            <i class="fa-regular fa-comment"></i>
-            <i class="fa-regular fa-paper-plane"></i>
-            <i class="fa-regular fa-bookmark"></i>
-        </div>
-    </div>
+        <button type="button" id="repetir">Ver de novo</button>
+    </main>
 </body>
 
 </html>
